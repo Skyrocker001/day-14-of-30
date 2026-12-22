@@ -1,0 +1,174 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0; 
+}
+
+/* NAVIGATION */
+.navbar {
+    width: 100%;
+    background-color: #537fbd;
+    font-family: 'Courier New', Courier, monospace;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 10px;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: rgb(39, 46, 46);
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px;
+}
+
+header {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.profile-container {
+  position: relative; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-container img { 
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+
+.profile-container figure {
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.profile-container figcaption {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+section ol,
+section ul {
+    padding-left: 25px;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    background-color: green;
+    color: white;
+
+    padding: 6px 14px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+body {
+  width: 100%;
+  min-height: 100dvh;
+  background-color: #f1f1f1;
+  font-family: 'inter', sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+section {
+  width: 100%;
+  padding: 25px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+.scroll-to-top a {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #161c25;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #423f3f;
+}
+
+@media screen and (max-width: 800px) {
+
+    .navbar ul {
+        gap: 8px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+        padding: 5px;
+    }
+
+
+    .profile-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 15px 25px;
+        gap: 15px;
+    }
+
+    .profile-heading h1 {
+        font-size: clamp(24px, 7vw, 36px);
+    }
+
+    section {
+        padding: 20px;
+    }
+}
